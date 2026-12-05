@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /landlord
+Disallow: /settings
+Disallow: /dashboard
+
+Sitemap: https://nyumba.test/sitemap.xml
